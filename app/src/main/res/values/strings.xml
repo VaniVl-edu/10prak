@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">10prak</string>
+    <string name="editText_movie_hint">Введите название фильма</string>
+    <string name="addBtn_text">Добавить фильм</string>
+    <string name="btnInfo">Info</string>
+    <string name="btnSort">Sort</string>
+    <string name="btnClear">Clear</string>
+</resources>
